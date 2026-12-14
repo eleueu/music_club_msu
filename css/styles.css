@@ -2225,3 +2225,187 @@ textarea.field-input {
     flex-direction: column;
     gap: 12px;
 }
+
+/* =================================
+   AFISHA — PODCAST PAGE
+================================= */
+
+.afisha-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0 40px;
+    gap: 48px;
+    margin-top: 36px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+/* Вступление */
+
+.podcast-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.podcast-subtitle {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #AFC5FF;
+    margin: 0;
+    padding: 0;
+
+    text-shadow:
+        0 0 35px rgb(255, 236, 207),
+        0 0 100px rgba(0, 0, 0, 0.75);
+}
+
+.podcast-episode {
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    font-style: italic;
+    color: white;
+    opacity: 0.7;
+    margin: 0;
+    padding: 0;
+}
+
+.podcast-description {
+    width: 100%;
+    margin-top: 12px;
+    padding: 16px;
+
+    background-color: rgba(175, 197, 255, 0.1);
+    border-radius: 20px;
+    border: 0.5px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow:
+        inset -3px 3px 20px rgba(0, 2, 20, 0.5),
+        inset 3px -3px 20px rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(1px);
+    box-sizing: border-box;
+}
+
+.podcast-description .font-lato-14 {
+    line-height: 1.5;
+}
+
+/* Блоки с медиаконтентом */
+
+.media-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.media-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.media-heading .font-pd-mi-24 {
+    color: white;
+    text-shadow:
+        0 0 35px rgb(255, 236, 207),
+        0 0 100px rgba(0, 0, 0, 0.75);
+}
+
+.media-caption {
+    color: #AFC5FF;
+    opacity: 0.7;
+}
+
+/* Общая стеклянная подложка */
+
+.media-frame,
+.yandex-music-frame,
+.vk-podcast-frame {
+    width: 100%;
+    padding: 8px;
+
+    background-color: rgba(175, 197, 255, 0.08);
+    border-radius: 20px;
+    border: 0.5px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+        inset -3px 3px 20px rgba(0, 2, 20, 0.5),
+        inset 3px -3px 20px rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(1px);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Видео ВКонтакте */
+
+.video-frame {
+    aspect-ratio: 16 / 9;
+    padding: 0;
+}
+
+.video-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Яндекс Музыка */
+
+.yandex-music-frame {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+.yandex-music-frame iframe {
+    display: block;
+    width: 100%;
+    max-width: 614px;
+    height: 556px;
+    border: none;
+    border-radius: 20px;
+}
+
+/* VK Подкасты */
+
+.vk-podcast-frame {
+    padding: 12px;
+    min-height: 100px;
+}
+
+.vk-podcast-frame iframe {
+    max-width: 100%;
+}
+
+/* Мобильная адаптация */
+
+@media (max-width: 393px) {
+
+    .afisha-content {
+        padding-left: 40px;
+        padding-right: 40px;
+        gap: 40px;
+    }
+
+    .podcast-subtitle {
+        font-size: 18px;
+    }
+
+    .media-heading .font-pd-mi-24 {
+        font-size: 22px;
+    }
+
+    .yandex-music-frame iframe {
+        width: 100%;
+    }
+}

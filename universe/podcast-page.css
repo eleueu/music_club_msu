@@ -4,6 +4,7 @@ body.podcast-page .afisha-start {
 
 body.podcast-page .afisha-heading .font-pd-mi-32 {
     font-size: 26px;
+    margin-top: -40px;
 }
 
 body.podcast-page .afisha-content {
@@ -29,7 +30,7 @@ body.podcast-page .podcast-description {
 }
 
 body.podcast-page .podcast-description .font-lato-14 {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.3;
 }
 

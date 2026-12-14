@@ -2409,3 +2409,7 @@ textarea.field-input {
         width: 100%;
     }
 }
+
+.podcast-page .afisha-heading {
+    margin-top: -40px;
+}

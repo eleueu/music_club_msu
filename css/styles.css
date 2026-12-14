@@ -2413,3 +2413,11 @@ textarea.field-input {
 .podcast-page .afisha-heading {
     margin-top: -40px;
 }
+
+.podcast-page .podcast-subtitle {
+    margin-top: -20px;
+}
+
+.podcast-page .yandex-music-frame iframe {
+    height: 360px;
+}
